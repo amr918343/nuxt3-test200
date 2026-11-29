@@ -1,0 +1,13 @@
+{
+  "name": "nuxt3-test200",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "start": "node .output/server/index.mjs"
+  },
+  "dependencies": {
+    "nuxt": "^3.13.0"
+  }
+}
